@@ -1,0 +1,5 @@
+2026-01-07 20:24:58,356 - INFO - Downloading data from https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/train.csv
+2026-01-07 20:25:06,664 - INFO - Processing train dataset with 120000 records
+2026-01-07 20:25:40,396 - INFO - Downloading data from https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/test.csv
+2026-01-07 20:25:41,156 - INFO - Processing test dataset with 7600 records
+2026-01-07 20:25:43,227 - INFO - Processing completed successfully
