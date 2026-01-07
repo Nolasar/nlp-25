@@ -1,0 +1,28 @@
+project_name: "assets"
+output_dir: "vectors"
+plot_dir: "plots"
+log_file: "lab2_execution.log"
+
+data_urls:
+  train: "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/train.csv"
+  test: "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/test.csv"
+
+w2v_params:
+  vector_size: 128
+  window: 5
+  min_count: 5
+  workers: 8
+  epochs: 25
+
+visualization:
+  target_words:
+    - "computer"
+    - "football"
+    - "government"
+    - "market"
+
+class_mapping:
+  1: "World"
+  2: "Sports"
+  3: "Business"
+  4: "Sci_Tech"
