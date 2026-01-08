@@ -196,7 +196,19 @@ def main() -> None:
         
         results = []
         class_mapping = config['class_mapping']
-        
+
+        logger.info("Vectorizing train set...")
+        for idx, row in tqdm(train_df.iterrows(), total=len(train_df), desc="Vectorizing"):
+            text = f"{row['title']} {row['description']}"
+            vector = doc_vectorizer.vectorize_document(text)
+            
+            class_name = class_mapping.get(row['class_index'], "unknown").lower()
+            doc_id = f"{class_name}_{idx}"
+            
+            results.append((doc_id, vector))
+
+        data_handler.save_vectors(results, "train")
+
         logger.info("Vectorizing test set...")
         for idx, row in tqdm(test_df.iterrows(), total=len(test_df), desc="Vectorizing"):
             text = f"{row['title']} {row['description']}"
