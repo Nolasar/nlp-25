@@ -1,0 +1,86 @@
+2026-01-09 00:42:23,436 - INFO - Loading data from assets/vectors/train/vectors.tsv
+2026-01-09 00:42:23,437 - ERROR - An error occurred: Vector file not found at assets/vectors/train/vectors.tsv. Run Lab 2 first.
+Traceback (most recent call last):
+  File "/home/arus/projects/university/nlp-25/projects/rt-akhmarov/lab3/main.py", line 225, in main
+    X_train, y_train = loader.load_split("train")
+                       ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/arus/projects/university/nlp-25/projects/rt-akhmarov/lab3/main.py", line 97, in load_split
+    raise FileNotFoundError(f"Vector file not found at {file_path}. Run Lab 2 first.")
+FileNotFoundError: Vector file not found at assets/vectors/train/vectors.tsv. Run Lab 2 first.
+2026-01-09 00:44:59,004 - INFO - Loading data from assets/vectors/train/vectors.tsv
+2026-01-09 00:45:02,260 - INFO - Loading data from assets/vectors/test/vectors.tsv
+2026-01-09 00:45:02,454 - INFO - Loaded Train: (120000, 128), Test: (7600, 128)
+2026-01-09 00:45:02,454 - INFO - Normalizing data...
+2026-01-09 00:45:02,599 - INFO - Starting Kernel Experiments...
+2026-01-09 00:45:02,600 - INFO - Training SVM: Kernel=linear, Max_Iter=100
+2026-01-09 00:45:06,694 - INFO - Results: Acc=0.5396, F1=0.5206, Time=3.98s
+2026-01-09 00:45:06,694 - INFO - Training SVM: Kernel=linear, Max_Iter=250
+2026-01-09 00:45:15,396 - INFO - Results: Acc=0.6338, F1=0.6345, Time=8.44s
+2026-01-09 00:45:15,396 - INFO - Training SVM: Kernel=linear, Max_Iter=500
+2026-01-09 00:45:29,842 - INFO - Results: Acc=0.6317, F1=0.6361, Time=13.99s
+2026-01-09 00:45:29,842 - INFO - Training SVM: Kernel=linear, Max_Iter=1000
+2026-01-09 00:45:56,155 - INFO - Results: Acc=0.6376, F1=0.6382, Time=25.54s
+2026-01-09 00:45:56,155 - INFO - Training SVM: Kernel=rbf, Max_Iter=100
+2026-01-09 00:46:02,063 - INFO - Results: Acc=0.5238, F1=0.5253, Time=5.58s
+2026-01-09 00:46:02,063 - INFO - Training SVM: Kernel=rbf, Max_Iter=250
+2026-01-09 00:46:16,365 - INFO - Results: Acc=0.6366, F1=0.6255, Time=13.47s
+2026-01-09 00:46:16,365 - INFO - Training SVM: Kernel=rbf, Max_Iter=500
+2026-01-09 00:46:45,084 - INFO - Results: Acc=0.6797, F1=0.6819, Time=27.04s
+2026-01-09 00:46:45,084 - INFO - Training SVM: Kernel=rbf, Max_Iter=1000
+2026-01-09 00:47:42,535 - INFO - Results: Acc=0.7300, F1=0.7294, Time=54.22s
+2026-01-09 00:47:42,535 - INFO - Training SVM: Kernel=poly, Max_Iter=100
+2026-01-09 00:47:47,147 - INFO - Results: Acc=0.2563, F1=0.1160, Time=4.47s
+2026-01-09 00:47:47,147 - INFO - Training SVM: Kernel=poly, Max_Iter=250
+2026-01-09 00:47:58,789 - INFO - Results: Acc=0.2613, F1=0.1265, Time=11.26s
+2026-01-09 00:47:58,789 - INFO - Training SVM: Kernel=poly, Max_Iter=500
+2026-01-09 00:48:22,003 - INFO - Results: Acc=0.2696, F1=0.1437, Time=22.53s
+2026-01-09 00:48:22,004 - INFO - Training SVM: Kernel=poly, Max_Iter=1000
+2026-01-09 00:49:08,051 - INFO - Results: Acc=0.2949, F1=0.1915, Time=44.83s
+2026-01-09 00:49:08,070 - INFO - Saved results to assets/results/kernel_experiments.csv
+2026-01-09 00:49:08,071 - INFO - Starting Feature Engineering Experiments (PCA)...
+2026-01-09 00:49:08,209 - INFO - Reducing dimensions to 50 using PCA
+2026-01-09 00:49:22,155 - INFO - PCA-50: Acc=0.4800, Time=13.45s
+2026-01-09 00:49:22,155 - INFO - Reducing dimensions to 20 using PCA
+2026-01-09 00:49:28,237 - INFO - PCA-20: Acc=0.4104, Time=5.61s
+2026-01-09 00:49:28,237 - INFO - Reducing dimensions to 10 using PCA
+2026-01-09 00:49:32,671 - INFO - PCA-10: Acc=0.5047, Time=4.03s
+2026-01-09 00:49:32,672 - INFO - Saved results to assets/results/pca_experiments.csv
+2026-01-09 00:49:32,672 - INFO - All experiments completed.
+2026-01-09 00:56:39,659 - INFO - MLflow tracking URI: sqlite:///mlflow.db
+2026-01-09 00:56:39,659 - INFO - Loading data from assets/vectors/train/vectors.tsv
+2026-01-09 00:56:42,864 - INFO - Loading data from assets/vectors/test/vectors.tsv
+2026-01-09 00:56:43,049 - INFO - Loaded Train: (120000, 128), Test: (7600, 128)
+2026-01-09 00:56:43,049 - INFO - Normalizing data...
+2026-01-09 00:56:43,186 - INFO - Starting Kernel Experiments...
+2026-01-09 00:56:43,288 - INFO - Training SVM_linear_100
+2026-01-09 00:56:47,346 - INFO - Finished SVM_linear_100: Acc=0.5396
+2026-01-09 00:56:47,362 - INFO - Training SVM_linear_250
+2026-01-09 00:56:56,334 - INFO - Finished SVM_linear_250: Acc=0.6338
+2026-01-09 00:56:56,347 - INFO - Training SVM_linear_500
+2026-01-09 00:57:11,696 - INFO - Finished SVM_linear_500: Acc=0.6317
+2026-01-09 00:57:11,710 - INFO - Training SVM_linear_1000
+2026-01-09 00:57:38,268 - INFO - Finished SVM_linear_1000: Acc=0.6376
+2026-01-09 00:57:38,281 - INFO - Training SVM_rbf_100
+2026-01-09 00:57:44,234 - INFO - Finished SVM_rbf_100: Acc=0.5238
+2026-01-09 00:57:44,247 - INFO - Training SVM_rbf_250
+2026-01-09 00:57:58,900 - INFO - Finished SVM_rbf_250: Acc=0.6366
+2026-01-09 00:57:58,914 - INFO - Training SVM_rbf_500
+2026-01-09 00:58:27,744 - INFO - Finished SVM_rbf_500: Acc=0.6797
+2026-01-09 00:58:27,759 - INFO - Training SVM_rbf_1000
+2026-01-09 00:59:25,186 - INFO - Finished SVM_rbf_1000: Acc=0.7300
+2026-01-09 00:59:25,200 - INFO - Training SVM_poly_100
+2026-01-09 00:59:30,279 - INFO - Finished SVM_poly_100: Acc=0.2563
+2026-01-09 00:59:30,293 - INFO - Training SVM_poly_250
+2026-01-09 00:59:42,405 - INFO - Finished SVM_poly_250: Acc=0.2613
+2026-01-09 00:59:42,419 - INFO - Training SVM_poly_500
+2026-01-09 01:00:06,107 - INFO - Finished SVM_poly_500: Acc=0.2696
+2026-01-09 01:00:06,121 - INFO - Training SVM_poly_1000
+2026-01-09 01:00:52,884 - INFO - Finished SVM_poly_1000: Acc=0.2949
+2026-01-09 01:00:52,891 - INFO - Starting Feature Engineering Experiments (PCA)...
+2026-01-09 01:00:53,076 - INFO - Reducing dimensions to 50...
+2026-01-09 01:01:06,856 - INFO - Finished PCA_50: Acc=0.4800
+2026-01-09 01:01:06,892 - INFO - Reducing dimensions to 20...
+2026-01-09 01:01:13,207 - INFO - Finished PCA_20: Acc=0.4104
+2026-01-09 01:01:13,244 - INFO - Reducing dimensions to 10...
+2026-01-09 01:01:17,896 - INFO - Finished PCA_10: Acc=0.5047
+2026-01-09 01:01:17,902 - INFO - All experiments completed.

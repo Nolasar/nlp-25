@@ -1,0 +1,17 @@
+project_name: "ag_news_analysis"
+experiment_name: "Lab3.2_Topic_Modeling-exp2"
+output_dir: "assets/topics"
+plot_dir: "assets/plots"
+log_file: "lab3_2_execution.log"
+
+lda_params:
+  topic_range: [2, 3, 5, 7, 10, 15, 20, 40, 50]
+  dataset_classes: 4
+  iterations: [1,]
+  top_n_words: 10
+
+class_mapping_reverse:
+  "World": 0
+  "Sports": 1
+  "Business": 2
+  "Sci_Tech": 3

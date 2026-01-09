@@ -1,0 +1,25 @@
+project_name: "ag_news_analysis"
+experiment_name: "Lab3_SVM_Classification_v2"
+input_dir: "assets/vectors"
+output_dir: "assets/results"
+log_file: "lab3_execution.log"
+
+experiments:
+  kernels:
+    - "linear"
+    - "rbf"
+    - "poly"
+  iterations: [100, 500, 1000, 2000]
+
+feature_engineering:
+  enabled: true
+  method: "pca" 
+  components: [50, 20, 10]
+  best_kernel: "linear"
+  best_iter: 1000
+
+class_mapping_reverse:
+  "World": 0
+  "Sports": 1
+  "Business": 2
+  "Sci_Tech": 3
